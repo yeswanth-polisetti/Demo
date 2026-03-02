@@ -1,5 +1,6 @@
 class Demo{
     public static void main(String[] args){
-        System.out.println("Welcome to Demo Project...");
+        // UC1:
+        System.out.println("OOPS");
     }
 }
